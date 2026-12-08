@@ -1,0 +1,4 @@
+planet,mass_jupiter,period_days,e_sin_omega,e_cos_omega,mean_longitude_deg
+b,0.0250,11.5076,0.0497,0.0494,83.9
+c,0.4007,22.5635,0.0049,0.0313,322.1
+d,0.7297,48.9273,-0.055,0.0621,166.1
