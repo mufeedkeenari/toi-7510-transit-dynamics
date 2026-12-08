@@ -33,3 +33,9 @@ This is a local refinement of a published starting point. It illustrates the dyn
 ## Data and credit
 
 Rafael Brahm and collaborators published the measurements in *The Astrophysical Journal Letters* **995**, L43 (2025), CC BY 4.0. The included CSVs transcribe the radial velocities from Table 1, the measured timings from Tables 3–5, and the starting elements from Table 6. Upper and lower reported timing uncertainties are averaged. The independent integration, refinement, withheld velocity comparison, and figure are the analysis here. [Paper and source tables](https://doi.org/10.3847/2041-8213/ae2603) · [License](https://creativecommons.org/licenses/by/4.0/)
+
+## Software license
+
+The repository owner's original software and documentation are licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Use of that material outside the permitted purposes requires separate permission from the owner.
+
+The three CSVs in `data/` transcribe tables by Brahm et al. and retain the source article's CC BY 4.0 license.
