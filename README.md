@@ -1,6 +1,6 @@
 # Learning orbital dynamics from the transit times of TOI-7510
 
-I wanted to understand why three planets that orbit on regular-looking schedules can still transit early or late by hours. This study uses measured transit times and Doppler velocities to refine one interacting orbit model of TOI-7510. It starts from the published orbital estimates and checks the resulting model on Doppler measurements withheld from the fit.
+The three planets of TOI-7510 tug on one another. Their transits can arrive hours early or late relative to a constant-period prediction. I fitted an interacting orbit to the published transit times and some of the stellar Doppler measurements, keeping every fourth velocity from each instrument aside to see what the refit could predict.
 
 ![Three transit timing curves and a comparison of held Doppler residuals](docs/transit-dynamics.png)
 
@@ -13,7 +13,7 @@ python study.py
 
 The input tables are included and the fit runs offline. It writes the fitted parameters and errors to `output/results.json` and produces the figure. Allow several minutes for the numerical fit. The default uses up to 28 optimizer evaluations, each of which can require several numerical orbit integrations. With `--hold-phase 1` you can change which Doppler rows are withheld.
 
-## What happened in the default run
+## Transit fits and withheld velocities
 
 | | Published starting elements | Local refinement |
 | --- | ---: | ---: |
